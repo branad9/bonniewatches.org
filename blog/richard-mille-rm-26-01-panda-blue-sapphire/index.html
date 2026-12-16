@@ -409,10 +409,157 @@
 
         <style>
             .blog-content-container,
-            .blog-content-container * {
+            .blog-content-container *:not(.blog-table-wrap):not(table):not(thead):not(tbody):not(tr):not(th):not(td):not(a) {
                 color: inherit !important;
                 font-family: inherit !important;
                 background-color: transparent !important;
+            }
+
+            .blog-content-container {
+                font-family: inherit !important;
+            }
+
+            .blog-content-container a {
+                color: #2563eb !important;
+                text-decoration: underline;
+                text-underline-offset: 3px;
+            }
+
+            .dark .blog-content-container a {
+                color: #93c5fd !important;
+            }
+
+            .blog-table-wrap {
+                overflow-x: auto;
+                max-inline-size: 100%;
+                margin: 2rem 0;
+                border-radius: 1rem;
+                border: 1px solid #e2e8f0;
+                background: #ffffff;
+                box-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.08);
+                container-type: inline-size;
+            }
+
+            .dark .blog-table-wrap {
+                border-color: rgba(255, 255, 255, 0.14);
+                background: #12131a;
+                box-shadow: 0 18px 40px -15px rgba(0, 0, 0, 0.85);
+            }
+
+            .blog-content-container table {
+                width: 100% !important;
+                border-collapse: separate !important;
+                border-spacing: 0 !important;
+                border: 0 !important;
+                margin: 0 !important;
+                font-size: 0.9375rem !important;
+                font-family: inherit !important;
+            }
+
+            .blog-content-container th,
+            .blog-content-container td {
+                border: 0 !important;
+                border-bottom: 1px solid #e2e8f0 !important;
+                padding: 0.95rem 1.25rem !important;
+                vertical-align: top !important;
+                text-align: left !important;
+                background-color: transparent !important;
+                color: #334155 !important;
+                font-family: inherit !important;
+            }
+
+            .dark .blog-content-container th,
+            .dark .blog-content-container td {
+                border-bottom-color: rgba(255, 255, 255, 0.08) !important;
+                color: #e2e8f0 !important;
+            }
+
+            .blog-content-container tbody tr:last-child td {
+                border-bottom: 0 !important;
+            }
+
+            .blog-content-container td p,
+            .blog-content-container th p {
+                margin: 0 !important;
+                line-height: 1.6 !important;
+                font-size: inherit !important;
+                color: inherit !important;
+            }
+
+            .blog-content-container td span,
+            .blog-content-container th span {
+                font-size: inherit !important;
+                color: inherit !important;
+            }
+
+            .blog-content-container tbody td:first-child {
+                width: 34%;
+                font-weight: 600 !important;
+                color: #0f172a !important;
+                border-right: 1px solid #f1f5f9 !important;
+            }
+
+            .dark .blog-content-container tbody td:first-child {
+                color: #ffffff !important;
+                border-right: 1px solid rgba(255, 255, 255, 0.07) !important;
+            }
+
+            .blog-content-container tbody tr:nth-child(odd) td {
+                background-color: #ffffff !important;
+            }
+
+            .blog-content-container tbody tr:nth-child(even) td {
+                background-color: #f8fafc !important;
+            }
+
+            .dark .blog-content-container tbody tr:nth-child(odd) td {
+                background-color: #12131a !important;
+            }
+
+            .dark .blog-content-container tbody tr:nth-child(even) td {
+                background-color: #191b24 !important;
+            }
+
+            .blog-content-container tbody tr:hover td {
+                background-color: rgba(99, 102, 241, 0.06) !important;
+                transition: background-color 0.15s ease;
+            }
+
+            .dark .blog-content-container tbody tr:hover td {
+                background-color: rgba(139, 92, 246, 0.14) !important;
+            }
+
+            .blog-content-container thead tr th,
+            .blog-content-container thead tr td {
+                background: linear-gradient(90deg, #0f172a 0%, #1e293b 100%) !important;
+                color: #ffffff !important;
+                font-weight: 700 !important;
+                font-size: 0.8125rem !important;
+                letter-spacing: 0.08em !important;
+                text-transform: uppercase !important;
+                border-bottom: 2px solid rgba(99, 102, 241, 0.5) !important;
+                padding-top: 1.05rem !important;
+                padding-bottom: 1.05rem !important;
+            }
+
+            .dark .blog-content-container thead tr th,
+            .dark .blog-content-container thead tr td {
+                background: linear-gradient(90deg, #1e1b4b 0%, #172554 100%) !important;
+                color: #ffffff !important;
+                border-bottom: 2px solid rgba(168, 85, 247, 0.55) !important;
+            }
+
+            @container (width < 520px) {
+                .blog-content-container th,
+                .blog-content-container td {
+                    padding: 0.75rem 0.9rem !important;
+                    font-size: 0.875rem !important;
+                }
+
+                .blog-content-container td:first-child,
+                .blog-content-container th:first-child {
+                    width: 40%;
+                }
             }
 
             .blog-content-container img {
@@ -527,39 +674,6 @@
             </div>
 
             <div class="grid md:grid-cols-3 gap-8">
-                                    <a href="https://bonniewatches.org/blog/rolex-datejust-zebra-116199sanr-blog-6b22563d86508" class="group">
-                        <article class="cursor-pointer">
-                            <!-- Image Wrapper -->
-                            <div
-                                class="aspect-[3/2] overflow-hidden rounded-2xl mb-5 bg-gray-100 dark:bg-gray-800 relative">
-                                <img loading="lazy" src="/images/posts/rolex-datejust-zebra-116199sanr-1-e5c6b60f.png" alt="Rolex Datejust 36 “Zebra” 116199SANR in White Gold | Opulent Horology"
-                                    class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500">
-                                <!-- Category Badge -->
-                                <div class="absolute top-4 left-4">
-                                    <span
-                                        class="inline-block px-3 py-1 text-[10px] font-bold tracking-wide uppercase rounded-full bg-blue-100 text-blue-800 dark:bg-blue-500/20 dark:text-blue-300">
-                                        design
-                                    </span>
-                                </div>
-                            </div>
-
-                            <!-- Content -->
-                            <div class="space-y-2">
-                                <!-- Meta -->
-                                <div
-                                    class="flex items-center space-x-2 text-[10px] font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400">
-                                    <span>Editorial Team</span>
-                                    <span>•</span>
-                                    <time>Dec 16, 2026</time>
-                                </div>
-                                <!-- Title -->
-                                <h3
-                                    class="text-xl font-bold leading-tight text-gray-900 dark:text-white group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors">
-                                    Rolex Datejust 36 “Zebra” 116199SANR in White Gold | Opulent Horology
-                                </h3>
-                            </div>
-                        </article>
-                    </a>
                                     <a href="https://bonniewatches.org/blog/rolex-datejust-zebra-special-edition-116199sanr-blog-6b22523ad0cfa" class="group">
                         <article class="cursor-pointer">
                             <!-- Image Wrapper -->
@@ -626,6 +740,39 @@
                             </div>
                         </article>
                     </a>
+                                    <a href="https://bonniewatches.org/blog/replicawatchesforsales-hublot-big-bang-7750-swiss-rg-seo-blog-6afac959643f7" class="group">
+                        <article class="cursor-pointer">
+                            <!-- Image Wrapper -->
+                            <div
+                                class="aspect-[3/2] overflow-hidden rounded-2xl mb-5 bg-gray-100 dark:bg-gray-800 relative">
+                                <img loading="lazy" src="/images/posts/hublot-big-bang-7750-swiss-rg-ai-hero.jpg" alt="Hublot Big Bang 7750 Swiss RG: A Bold Rose-Gold Chronograph Look"
+                                    class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500">
+                                <!-- Category Badge -->
+                                <div class="absolute top-4 left-4">
+                                    <span
+                                        class="inline-block px-3 py-1 text-[10px] font-bold tracking-wide uppercase rounded-full bg-blue-100 text-blue-800 dark:bg-blue-500/20 dark:text-blue-300">
+                                        design
+                                    </span>
+                                </div>
+                            </div>
+
+                            <!-- Content -->
+                            <div class="space-y-2">
+                                <!-- Meta -->
+                                <div
+                                    class="flex items-center space-x-2 text-[10px] font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400">
+                                    <span>Editorial Team</span>
+                                    <span>•</span>
+                                    <time>Nov 16, 2026</time>
+                                </div>
+                                <!-- Title -->
+                                <h3
+                                    class="text-xl font-bold leading-tight text-gray-900 dark:text-white group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors">
+                                    Hublot Big Bang 7750 Swiss RG: A Bold Rose-Gold Chronograph Look
+                                </h3>
+                            </div>
+                        </article>
+                    </a>
                             </div>
         </section>
 
@@ -649,7 +796,7 @@
             <h2 class="text-3xl md:text-5xl font-bold mb-6 text-gray-900 dark:text-white tracking-tight transition-colors">Subscribe to our newsletter</h2>
             <p class="text-gray-600 dark:text-gray-300 mb-10 max-w-lg mx-auto text-lg transition-colors">Get the latest posts delivered right to your inbox. No spam, just good content.</p>
             <form action="#" method="POST" onsubmit="event.preventDefault(); alert('Subscribed successfully!');" class="flex flex-col sm:flex-row items-center justify-center gap-3 max-w-md mx-auto">
-                <input type="hidden" name="_token" value="DR75k7NQWKQoSkQG9SCaD9DbkLaLr7e8gqzNQxap" autocomplete="off">                <input type="email" placeholder="Enter your email" class="w-full px-6 py-4 rounded-full bg-white border border-gray-200 text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent dark:bg-white/10 dark:border-white/20 dark:text-white dark:placeholder-gray-400 dark:focus:bg-white/20 dark:focus:border-white transition-all backdrop-blur-sm" required>
+                <input type="hidden" name="_token" value="c39YqltuhMC1Gibjpmh19D18NHbGz51eTde0uXuT" autocomplete="off">                <input type="email" placeholder="Enter your email" class="w-full px-6 py-4 rounded-full bg-white border border-gray-200 text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent dark:bg-white/10 dark:border-white/20 dark:text-white dark:placeholder-gray-400 dark:focus:bg-white/20 dark:focus:border-white transition-all backdrop-blur-sm" required>
                 <button type="submit" class="w-full sm:w-auto px-8 py-4 bg-gray-900 text-white dark:bg-white dark:text-black rounded-full font-bold hover:bg-gray-800 dark:hover:bg-gray-100 transition-colors shadow-lg">Subscribe</button>
             </form>
         </div>
